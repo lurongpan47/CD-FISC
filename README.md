@@ -92,6 +92,39 @@ python3 cd_fisc.py --outdir my_results
 
 ---
 
+## 📊 Visualization
+
+Generate publication-quality plots with `visualize.py`:
+
+```bash
+# Install matplotlib (optional, for visualization only)
+pip3 install matplotlib
+
+# Generate all plots
+python3 visualize.py --all
+
+# Top 10 candidates bar chart
+python3 visualize.py --top-n 10
+
+# Field scan for a specific compound
+python3 visualize.py --compound Pd-Mn
+
+# Validation traces (UTe2, URhGe)
+python3 visualize.py --validation
+
+# Compare modes (JP/ISO/FM/ZB/TOP)
+python3 visualize.py --mode-compare
+```
+
+### Example Plots
+
+- **Top candidates:** Horizontal bar chart of peak Tc values
+- **Field scans:** Tc(B) curves for individual compounds
+- **Validation traces:** URhGe re-entrant behavior, JP dome
+- **Mode comparison:** Boxplots of Tc distributions by mechanism
+
+---
+
 ## 📦 Dependencies
 
 **Standard library only** – no external packages required:
@@ -125,11 +158,14 @@ Python 3.8+ recommended.
 ```
 CD-FISC/
 ├── cd_fisc.py              # Main production code
+├── visualize.py            # Visualization toolkit (requires matplotlib)
 ├── README.md               # This file
 ├── LICENSE                 # MIT License
-└── cd_fisc_output/         # Generated outputs (git-ignored)
-    ├── cd_fisc_predictions.json
-    └── cd_fisc_database.csv
+├── CITATION.cff            # Citation metadata
+├── examples/               # Pre-generated outputs
+│   ├── cd_fisc_predictions.json
+│   └── cd_fisc_database.csv
+└── figures/                # Generated plots (git-ignored)
 ```
 
 ---

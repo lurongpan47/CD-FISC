@@ -1,5 +1,6 @@
-# Output directory
+# Output directories
 cd_fisc_output/
+figures/
 
 # Python
 __pycache__/

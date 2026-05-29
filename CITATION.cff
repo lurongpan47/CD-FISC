@@ -1,0 +1,56 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "CD-FISC: Field-Induced Superconductivity in Normal Materials"
+abstract: >
+  A Communication Dynamics (CD) framework for predicting field-induced
+  superconductivity in normal materials via five field-modification channels:
+  Zeeman pair-breaking, Jaccarino-Peter compensation, Ising spin-orbit pinning,
+  FM-fluctuation enhancement, and topological proximity. Validated against UTe2,
+  URhGe, CeRh2As2, and lambda-BETS2FeCl4. Predicts 86 candidate compounds with
+  peak Tc ranging from mK to 70 K under high magnetic fields (0-100 T).
+authors:
+  - family-names: Pan
+    given-names: Lurong
+    orcid: "https://orcid.org/0000-0000-0000-0000"
+  - family-names: Tanik
+    given-names: M.
+repository-code: "https://github.com/lurongpan47/CD-FISC"
+url: "https://github.com/lurongpan47/CD-FISC"
+license: MIT
+version: 1.0.0
+date-released: 2026-05-28
+keywords:
+  - superconductivity
+  - field-induced
+  - communication dynamics
+  - materials design
+  - high magnetic fields
+  - heavy fermions
+  - topological materials
+references:
+  - type: article
+    title: >
+      Field-Induced Superconductivity in Normal Materials:
+      A Communication Dynamics Framework
+    authors:
+      - family-names: Pan
+        given-names: L.
+      - family-names: Tanik
+        given-names: M.
+    year: 2026
+    journal: "arXiv preprint"
+    notes: "Main paper (to be published)"
+  - type: article
+    title: >
+      Communication Dynamics: An error-content Fourier-channel framework
+      for atomic energy prediction, superconductor screening, and
+      multi-domain materials design
+    authors:
+      - family-names: Pan
+        given-names: L.
+      - family-names: Tanik
+        given-names: M.
+    year: 2026
+    journal: "Physical Review X"
+    notes: "Companion Paper I"
